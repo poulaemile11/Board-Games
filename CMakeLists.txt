@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 4.4)
+project(board_games)
+
+set(CMAKE_CXX_STANDARD 17)
+
+include_directories(.)
+
+add_executable(board_games
+        BoardGame_Framework.h
+        main.cpp
+        XO-Windows.cpp
+        XO_Game.cpp
+        XO_Game.h)
