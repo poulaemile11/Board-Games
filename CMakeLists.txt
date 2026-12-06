@@ -10,4 +10,6 @@ add_executable(board_games
         main.cpp
         XO-Windows.cpp
         XO_Game.cpp
-        XO_Game.h)
+        XO_Game.h
+        Memory_Tic_Tac_Toe.cpp
+        Memory_Tic_Tac_Toe.h)
