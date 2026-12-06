@@ -11,7 +11,7 @@
 #include <string>
 #include <vector>
 
-template <typename T>
+
 
 class MemoryXOBoard : public bgf::Board<char> {
 private:

@@ -74,7 +74,14 @@ std::vector<bgf::Move<char> > MemoryXOBoard::get_valid_moves(char symbol) const 
     return moves;
 }
 
-std::vector<std::vector<T>>MemoryXOBoard:: get_display_matrix() const  {
-     std::vector<std::vector<T>>display = board;
-
+std::vector<std::vector<char>>MemoryXOBoard:: get_display_matrix() const  {
+     std::vector<std::vector<char>>display = board;
+    for (int i = 0; i < rows; ++i) {
+        for (int j = 0; j < columns; ++j) {
+            if (board[i][j] != BLANK) {
+                display[i][j] = Hidden;
+            }
+        }
+    }
+    return display;
 }
