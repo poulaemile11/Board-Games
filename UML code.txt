@@ -1,0 +1,113 @@
+@startuml
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "bgf" {
+    class "Move<T>" as Move {
+        # int x
+        # int y
+        # T symbol
+        # optional<pair<int, int>> origin
+        + get_x() : int
+        + get_y() : int
+        + get_symbol() : T
+        + get_origin() : optional<pair<int, int>>
+        + has_origin() : bool
+    }
+
+    abstract class "Board<T>" as Board {
+        # int rows
+        # int columns
+        # vector<vector<T>> board
+        # int n_moves
+        + {abstract} update_board(move : const Move<T>&) : bool
+        + {abstract} is_win(player : const Player<T>&) : bool
+        + is_lose(player : const Player<T>&) : bool
+        + {abstract} is_draw(player : const Player<T>&) : bool
+        + game_is_over(player : const Player<T>&) : bool
+        + undo_move(move : const Move<T>&) : bool
+        + clone() : unique_ptr<Board<T>>
+        + get_valid_moves(symbol : T) : vector<Move<T>>
+        + get_display_matrix() : vector<vector<T>>
+    }
+
+    class "Player<T>" as Player {
+        # string name
+        # T symbol
+        # PlayerType type
+        # const Board<T>* boardPtr
+        + get_name() : string
+        + get_symbol() : T
+        + get_type() : PlayerType
+        + set_board_ptr(b : const Board<T>*) : void
+        + choose_move() : optional<Move<T>>
+    }
+
+    class "RandomPlayer<T>" as RandomPlayer {
+        - mt19937 rng
+        + choose_move() : optional<Move<T>>
+    }
+
+    abstract class "UI<T>" as UI {
+        + {abstract} display_message(message : const string&) : void
+        + {abstract} display_board_matrix(matrix : const vector<vector<T>>&) : void
+        + {abstract} setup_players() : array<shared_ptr<Player<T>>, 2>
+        + {abstract} get_human_move(player : const Player<T>&) : optional<Move<T>>
+    }
+
+    class "ConsoleUI<T>" as ConsoleUI {
+        # int cell_width
+        # prompt_player_name(label : const string&) : string
+        # prompt_player_type(label : const string&) : PlayerType
+        + display_message(message : const string&) : void
+        + display_board_matrix(matrix : const vector<vector<T>>&) : void
+    }
+
+    class "GameEngine<T>" as GameEngine {
+        - shared_ptr<Board<T>> boardPtr
+        - array<shared_ptr<Player<T>>, 2> players
+        - shared_ptr<UI<T>> ui
+        - int current_turn
+        - GameStatus status
+        - string status_message
+        + submit_move(move : const Move<T>&) : bool
+        + step_ai() : bool
+        + run() : void
+    }
+}
+
+class XOBoard {
+    - {static} BLANK : char = ' '
+    + update_board(move : const bgf::Move<char>&) : bool
+    + undo_move(move : const bgf::Move<char>&) : bool
+    + is_win(player : const bgf::Player<char>&) : bool
+    + is_draw(player : const bgf::Player<char>&) : bool
+    + clone() : unique_ptr<bgf::Board<char>>
+    + get_valid_moves(symbol : char) : vector<bgf::Move<char>>
+}
+
+class XOMinimaxPlayer {
+    - opponent_symbol() : char
+    - minimax(sim_board : bgf::Board<char>&, depth : int, is_maximizing : bool) : int
+    + choose_move() : optional<bgf::Move<char>>
+}
+
+class XOConsoleUI {
+    + setup_players() : array<shared_ptr<bgf::Player<char>>, 2>
+    + get_human_move(player : const bgf::Player<char>&) : optional<bgf::Move<char>>
+}
+
+Player <|-- RandomPlayer
+UI <|-- ConsoleUI
+Board <|-- XOBoard
+Player <|-- XOMinimaxPlayer
+ConsoleUI <|-- XOConsoleUI
+
+GameEngine o-- Board : boardPtr
+GameEngine o-- Player : players[2]
+GameEngine o-- UI : ui
+Player --> Board : boardPtr
+Board ..> Move : uses
+UI ..> Move : produces
+XOMinimaxPlayer ..> Board : clones & simulates
+@enduml
