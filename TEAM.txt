@@ -5,7 +5,7 @@ ZIP_FILE:      CS213_A2_Part2_S07_20250126_20250511_20250530_20250775.zip
 
 ID1:           20250126
 NAME1:         Poula Emile Sdik
-FILES1:        Memory.h, Memory.cpp
+FILES1:        Numerical_board.cpp , Numerical_board
 
 ID2:           20250511
 NAME2:         Martin Eshaq Halim
