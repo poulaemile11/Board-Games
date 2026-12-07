@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 4.4)
 project(board_games)
 
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 
 include_directories(.)
 
@@ -12,4 +12,8 @@ add_executable(board_games
         XO_Game.cpp
         XO_Game.h
         Memory_Tic_Tac_Toe.cpp
-        Memory_Tic_Tac_Toe.h)
+        Memory_Tic_Tac_Toe.h
+        NumericalConsoleUI.cpp
+        NumericalConsoleUI.h
+        Numerical_board.cpp
+        Numerical_board.h)
