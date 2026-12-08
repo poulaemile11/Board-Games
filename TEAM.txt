@@ -1,24 +1,24 @@
 // File with team details and who did which part of the code
-SECTION:       S05
+SECTION:       S07
 
-ZIP_FILE:      CS213_A2_Part2_S05_ID1_ID2_ID3_ID4.zip
+ZIP_FILE:      A3_S07_Part1_Sarah_20250126_20250511_20250530_20250775.zip
 
-ID1:           20250001
-NAME1:         Full Name
-FILES1:        Memory.h, Memory.cpp
+ID1:           20250126
+NAME1:         Poula Emile Sdik
+FILES1:        Numerical_board.h, Numerical_board.cpp
 
-ID2:           20250002
-NAME2:         Full Name
-FILES2:        CPU.h, CPU.cpp
+ID2:           20250511
+NAME2:         Martin Eshaq Halim
+FILES2:        Memory_Tic_Tac_Toe.h, Memory_Tic_Tac_Toe.cpp
 
-ID3:           20250003
-NAME3:         Full Name
-FILES3:        Machine.h, Machine.cpp
+ID3:           20250530
+NAME3:         Michael Hany Fathy
+FILES3:        Memory_Tic_Tac_Toe.h, Memory_Tic_Tac_Toe.cpp
 
-ID4:           20250004
-NAME4:         Full Name
-FILES4:        A2-S05-IDs.cpp
+ID4:           20250775
+NAME4:         Youssef Elhusseni
+FILES4:        NumericalConsoleUI.cpp , NumericalConsoleUI.h
 
-GITHUB:        https://github.com/...
+GITHUB:        https://github.com/poulaemile11/Board-Games
 VIDEO_DESIGN:  https://youtube.com/...
 VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
