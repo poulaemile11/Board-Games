@@ -35,8 +35,7 @@ bool Numerical_board::update_board(const bgf::Move<char> &move)
     {
         return false;
     }
-    if (places.contains(num)==false)
-    {
+if (places.find(num) == places.end())    {
         return false;
     }
     bool odd_turn = (n_moves % 2 == 0);

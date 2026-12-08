@@ -94,11 +94,11 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> MemoryConsoleUI::setup_players
     const char symbols[2] = { 'X', 'O' };
     const std::string labels[2] = { "Player 1 (X)", "Player 2 (O)" };
 
-    for (int i = 0; i < 2; ++i) {
+       for (int i = 0; i < 2; ++i) {
         std::string name = prompt_player_name(labels[i]);
         bgf::PlayerType type = prompt_player_type(labels[i]);
 
-        if (type == bgf::PlayerType::RANDOM) {
+        if (type == bgf::PlayerType::RANDOM || type == bgf::PlayerType::AI) {
             players[i] = std::make_shared<bgf::RandomPlayer<char>>(name, symbols[i]);
         }
         else {
@@ -107,7 +107,6 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> MemoryConsoleUI::setup_players
     }
     return players;
 }
-
 std::optional<bgf::Move<char>> MemoryConsoleUI::get_human_move(const bgf::Player<char>& player) {
     int x = -1, y = -1;
     std::cout << player.get_name() << " (" << player.get_symbol()
