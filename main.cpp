@@ -6,7 +6,9 @@
 #include "XO_Game.h"
 #include <iostream>
 #include <limits>
-#include <memory> 
+#include <memory>
+#include "Numerical_board.h"
+#include "NumericalConsoleUI.h"
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -24,6 +26,14 @@ void play_game2() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_game1() {
+    auto ui = std::make_shared<NumericalConsoleUI>();
+    auto board = std::make_shared<Numerical_board>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -32,6 +42,7 @@ int main() {
             << "==============================\n"
             << "1. Classic X-O (3x3)\n"
             << "2. Memory Tic-Tac-Toe (3x3)\n"
+            << "3. Numerical XO\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -50,6 +61,9 @@ int main() {
             break;
         case 2:
             play_game2();
+            break;
+        case 3:
+            play_game1();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
