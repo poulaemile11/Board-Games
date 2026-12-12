@@ -1,4 +1,5 @@
 #include "BoardGame_Framework.h"
+#include "Misere_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
 #include "BoardGame_Framework.h"
@@ -34,6 +35,14 @@ void play_game1() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_misere_tic_tac_toe() {
+    auto ui = std::make_shared<misere_tic_tac_toeConsoleUI>();
+    auto board = std::make_shared<misere_tic_tac_toeBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -43,6 +52,7 @@ int main() {
             << "1. Classic X-O (3x3)\n"
             << "2. Memory Tic-Tac-Toe (3x3)\n"
             << "3. Numerical XO\n"
+            << "4. misere_tic_tac_toe XO\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -64,6 +74,9 @@ int main() {
             break;
         case 3:
             play_game1();
+            break;
+        case 4:
+            play_misere_tic_tac_toe();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
