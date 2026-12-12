@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="board_games" targetName="board_games" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Board-Games.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/board_games.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Misere_Tic_Tac_Toe.h" beforeDir="false" afterPath="$PROJECT_DIR$/Misere_Tic_Tac_Toe.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Numerical_board.h" beforeDir="false" afterPath="$PROJECT_DIR$/Numerical_board.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/main.cpp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;poulaemile11&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/poulaemile11/Board-Games.git&quot;,
+    &quot;accountId&quot;: &quot;69e4eacb-5ed1-47fe-8f59-78517028031e&quot;
+  }
+}</component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="ni8bWE1H" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000386278257438" />
+      <entry key="MS500" value="1.131032809439616" />
+      <entry key="S2" value="1.601651513027634" />
+      <entry key="S5" value="1.816180728914682" />
+      <entry key="S10" value="1.9170862220954517" />
+      <entry key="S30" value="2.6910623800011813" />
+      <entry key="S60" value="5.436701067001322" />
+      <entry key="M2" value="12.026050403578664" />
+      <entry key="M5" value="26.644936689214664" />
+      <entry key="M10" value="47.0557465031736" />
+      <entry key="M15" value="66.66371633827336" />
+      <entry key="M30" value="114.76998184490274" />
+      <entry key="H1" value="171.06227645209256" />
+      <entry key="H2" value="218.50763405782914" />
+      <entry key="H4" value="250.16175663353533" />
+      <entry key="D1" value="281.9517860156539" />
+      <entry key="W1" value="287.97790083486035" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="8.860283460114294E-9" />
+      <entry key="MS500" value="0.02483817332388732" />
+      <entry key="S2" value="0.5294454966499669" />
+      <entry key="S5" value="1.137429038363579" />
+      <entry key="S10" value="1.507730666185212" />
+      <entry key="S30" value="2.0177629956176277" />
+      <entry key="S60" value="2.400988807223686" />
+      <entry key="M2" value="2.9693453688770033" />
+      <entry key="M5" value="4.414628171675445" />
+      <entry key="M10" value="7.544809992493654" />
+      <entry key="M15" value="11.12267314020263" />
+      <entry key="M30" value="20.124495868030195" />
+      <entry key="H1" value="30.210287222315138" />
+      <entry key="H2" value="38.346929867329585" />
+      <entry key="H4" value="43.63452171006326" />
+      <entry key="D1" value="48.8537002219332" />
+      <entry key="W1" value="49.833997278902046" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.018073270274756376" />
+      <entry key="MS500" value="0.4847252038788426" />
+      <entry key="S2" value="1.5834384682530622" />
+      <entry key="S5" value="2.5501637062414306" />
+      <entry key="S10" value="3.159481035086902" />
+      <entry key="S30" value="4.589264280029662" />
+      <entry key="S60" value="7.7581358844131" />
+      <entry key="M2" value="14.92841876910067" />
+      <entry key="M5" value="30.99832312623116" />
+      <entry key="M10" value="54.53329638509391" />
+      <entry key="M15" value="77.71580229972581" />
+      <entry key="M30" value="134.8289677936298" />
+      <entry key="H1" value="201.22373624399484" />
+      <entry key="H2" value="256.8238337444091" />
+      <entry key="H4" value="293.77888644994647" />
+      <entry key="D1" value="330.8022566332462" />
+      <entry key="W1" value="337.81142789491037" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="2.3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3NF6BdtyMeDHKwBHmJFJ8BIZTzw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "C/C++ File.main.cpp.executor": "Run",
+    "CMake Application.board_games.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/dell/OneDrive/Desktop/Board-Games",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.Mappings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\dell\OneDrive\Desktop\Board-Games" />
+    </key>
+  </component>
+  <component name="RunManager" selected="CMake Application.board_games">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="board_games" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="board_games" TARGET_NAME="board_games" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="board_games" RUN_TARGET_NAME="board_games">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="main.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Board-Games" TARGET_NAME="main.cpp" CONFIG_NAME="main.cpp">
+      <option name="sourceFile" value="main.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="C/C++ File.main.cpp" />
+      <item itemvalue="CMake Application.board_games" />
+    </list>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.board_games&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      },
+      &quot;second&quot;: &quot;8dfd5a21-bd3d-465e-a60e-b93349d572ef&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.board_games&quot;,
+        &quot;cmake&quot;: null
+      },
+      &quot;second&quot;: &quot;8dfd5a21-bd3d-465e-a60e-b93349d572ef&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 19
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="" />
+      <created>1796830346451</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796830346451</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

@@ -24,4 +24,6 @@ add_executable(board_games
         Numerical_board.cpp
         Numerical_board.h
         Misere_Tic_Tac_Toe.cpp
-        Misere_Tic_Tac_Toe.h)
+        Misere_Tic_Tac_Toe.h
+        SUS.h
+        SUS.cpp)

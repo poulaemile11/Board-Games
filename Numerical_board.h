@@ -16,7 +16,7 @@ private:
     unordered_set<int>taken_places ;
     static constexpr char BLANK = ' ';
     bool line_sums_to_15(int x1, int y1, int x2, int y2, int x3, int y3) const;
-    public:
+public:
     Numerical_board();
     bool update_board(const bgf::Move<char>& move) override;
     bool is_win(const bgf::Player<char>& player) const override;

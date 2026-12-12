@@ -18,6 +18,7 @@ private:
 public:
     misere_tic_tac_toeBoard();
 
+    
     bool update_board(const bgf::Move<char>& move) override;
     bool undo_move(const bgf::Move<char>& move) override;
     bool is_win(const bgf::Player<char>& player) const override;

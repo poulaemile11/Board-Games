@@ -10,6 +10,7 @@
 #include <memory>
 #include "Numerical_board.h"
 #include "NumericalConsoleUI.h"
+#include "SUS.h"
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -43,6 +44,13 @@ void play_misere_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_SUS_tic_tac_toe() {
+    auto ui = std::make_shared<Sus_UI>();
+    auto board = std::make_shared<Sus_board>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -53,6 +61,7 @@ int main() {
             << "2. Memory Tic-Tac-Toe (3x3)\n"
             << "3. Numerical XO\n"
             << "4. misere_tic_tac_toe XO\n"
+            << "5. SUS_tic_tac_toe \n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -78,6 +87,9 @@ int main() {
         case 4:
             play_misere_tic_tac_toe();
             break;
+            case 5:
+                play_SUS_tic_tac_toe();
+                break;
         default:
             std::cout << "Invalid choice. Try again.\n";
             break;
