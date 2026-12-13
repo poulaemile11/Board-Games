@@ -2,7 +2,7 @@
 #include "Misere_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
-#include "BoardGame_Framework.h"
+#include "Diamond_Tic_Tac_Toe.h"
 #include "Memory_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
@@ -55,6 +55,13 @@ void play_SUS_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_diamond_tic_tac() {
+    auto ui = std::make_shared<diamond_tic_tacConsoleUI>();
+    auto board = std::make_shared<diamond_tic_tacBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -64,8 +71,9 @@ int main() {
                 << "1. Classic X-O (3x3)\n"
                 << "2. Memory Tic-Tac-Toe (3x3)\n"
                 << "3. Numerical XO\n"
-                << "4. misere_tic_tac_toe XO\n"
+                << "4. Misere_tic_tac_toe XO\n"
                 << "5. SUS_tic_tac_toe \n"
+                << "5. Diamond_tic_tac_toe \n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -93,6 +101,9 @@ int main() {
                 break;
             case 5:
                 play_SUS_tic_tac_toe();
+                break;
+            case 6:
+                play_diamond_tic_tac();
                 break;
             default:
                 std::cout << "Invalid choice. Try again.\n";
