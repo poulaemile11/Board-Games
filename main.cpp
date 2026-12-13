@@ -4,9 +4,6 @@
 #include <iostream>
 #include "BoardGame_Framework.h"
 #include "Memory_Tic_Tac_Toe.h"
-#include "5x5_Tic_Tac_Toe.h"
-#include "XO_Game.h"
-#include <iostream>
 #include <limits>
 
 #include <memory>
@@ -19,6 +16,7 @@
 #include "Numerical_board.h"
 #include "NumericalConsoleUI.h"
 #include "SUS.h"
+
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
     auto board = std::make_shared<XOBoard>();
@@ -62,10 +60,23 @@ void play_SUS_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_diamond_tic_tac() {
+    auto ui = std::make_shared<diamond_tic_tacConsoleUI>();
+    auto board = std::make_shared<diamond_tic_tacBoard>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_5x5_tic_tac_toe() {
+    auto ui = std::make_shared<FiveByFiveConsoleUI>();
+    auto board = std::make_shared<FiveByFiveBoard>();
+    auto players = ui->setup_players();
 
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+#endif
 
 int main() {
     while (true) {
@@ -77,7 +88,8 @@ int main() {
                 << "3. Numerical XO\n"
                 << "4. Misere_tic_tac_toe XO\n"
                 << "5. SUS_tic_tac_toe \n"
-                << "5. Diamond_tic_tac_toe \n"
+                << "6. Diamond_tic_tac_toe \n"
+                << "7. 5x5 Tic-Tac-Toe\n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -110,6 +122,9 @@ int main() {
                 break;
             case 6:
                 play_diamond_tic_tac();
+                break;
+            case 7:
+                play_5x5_tic_tac_toe();
                 break;
             default:
                 std::cout << "Invalid choice. Try again.\n";
