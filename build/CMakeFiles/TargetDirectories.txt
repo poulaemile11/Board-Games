@@ -1,0 +1,3 @@
+C:/Users/mostafa gorafi/Board-Games/build/CMakeFiles/board_games.dir
+C:/Users/mostafa gorafi/Board-Games/build/CMakeFiles/edit_cache.dir
+C:/Users/mostafa gorafi/Board-Games/build/CMakeFiles/rebuild_cache.dir

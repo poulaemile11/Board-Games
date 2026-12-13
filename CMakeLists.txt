@@ -26,6 +26,4 @@ add_executable(board_games
         Misere_Tic_Tac_Toe.cpp
         Misere_Tic_Tac_Toe.h
         SUS.h
-        SUS.cpp
-        Diamond_Tic_Tac_Toe.h
-        Diamond_Tic_Tac_Toe.cpp)
+        SUS.cpp)

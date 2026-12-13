@@ -2,16 +2,21 @@
 #include "Misere_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
-#include "Diamond_Tic_Tac_Toe.h"
+#include "BoardGame_Framework.h"
 #include "Memory_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
 #include <limits>
 #include <memory>
+
+#include "BoardGame_Framework.h"
+#include "XO_Game.h"
+#include "Memory_Tic_Tac_Toe.h"
+#include "Misere_Tic_Tac_Toe.h"
+#include "5x5_Tic_Tac_Toe.h"
 #include "Numerical_board.h"
 #include "NumericalConsoleUI.h"
 #include "SUS.h"
-
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
     auto board = std::make_shared<XOBoard>();
@@ -55,27 +60,22 @@ void play_SUS_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-void play_diamond_tic_tac() {
-    auto ui = std::make_shared<diamond_tic_tacConsoleUI>();
-    auto board = std::make_shared<diamond_tic_tacBoard>();
-    auto players = ui->setup_players();
+
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
-                << "   FCAI Board Games Menu\n"
-                << "==============================\n"
-                << "1. Classic X-O (3x3)\n"
-                << "2. Memory Tic-Tac-Toe (3x3)\n"
-                << "3. Numerical XO\n"
-                << "4. Misere_tic_tac_toe XO\n"
-                << "5. SUS_tic_tac_toe \n"
-                << "5. Diamond_tic_tac_toe \n"
-                << "0. Exit\n"
-                << "Choose a game: ";
+            << "   FCAI Board Games Menu\n"
+            << "==============================\n"
+            << "1. Classic X-O (3x3)\n"
+            << "2. Memory Tic-Tac-Toe (3x3)\n"
+            << "3. Numerical XO\n"
+            << "4. misere_tic_tac_toe XO\n"
+            << "5. SUS_tic_tac_toe \n"
+            << "0. Exit\n"
+            << "Choose a game: ";
 
         int choice;
         if (!(std::cin >> choice)) {
@@ -84,30 +84,29 @@ int main() {
             continue;
         }
 
-        if (choice == 0) break;
+        if (choice == 0) {
+            break;
+        }
 
         switch (choice) {
-            case 1:
-                play_xo();
-                break;
-            case 2:
-                play_game2();
-                break;
-            case 3:
-                play_game1();
-                break;
-            case 4:
-                play_misere_tic_tac_toe();
-                break;
+        case 1:
+            play_xo();
+            break;
+        case 2:
+            play_game2();
+            break;
+        case 3:
+            play_game1();
+            break;
+        case 4:
+            play_misere_tic_tac_toe();
+            break;
             case 5:
                 play_SUS_tic_tac_toe();
                 break;
-            case 6:
-                play_diamond_tic_tac();
-                break;
-            default:
-                std::cout << "Invalid choice. Try again.\n";
-                break;
+        default:
+            std::cout << "Invalid choice. Try again.\n";
+            break;
         }
     }
     return 0;
