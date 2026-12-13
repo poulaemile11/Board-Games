@@ -76,7 +76,7 @@ void play_5x5_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-#endif
+
 
 int main() {
     while (true) {
@@ -133,3 +133,4 @@ int main() {
     }
     return 0;
 }
+// hello world
