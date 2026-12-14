@@ -2,20 +2,14 @@
 #include "Misere_Tic_Tac_Toe.h"
 #include "XO_Game.h"
 #include <iostream>
-#include "BoardGame_Framework.h"
 #include "Memory_Tic_Tac_Toe.h"
 #include <limits>
-
 #include <memory>
-
-#include "BoardGame_Framework.h"
-#include "XO_Game.h"
-#include "Memory_Tic_Tac_Toe.h"
-#include "Misere_Tic_Tac_Toe.h"
 #include "5x5_Tic_Tac_Toe.h"
 #include "Numerical_board.h"
 #include "NumericalConsoleUI.h"
 #include "SUS.h"
+#include "Diamond_Tic_Tac_Toe.h"
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -60,6 +54,7 @@ void play_SUS_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
 void play_diamond_tic_tac() {
     auto ui = std::make_shared<diamond_tic_tacConsoleUI>();
     auto board = std::make_shared<diamond_tic_tacBoard>();
@@ -105,18 +100,18 @@ int main() {
         }
 
         switch (choice) {
-        case 1:
-            play_xo();
-            break;
-        case 2:
-            play_game2();
-            break;
-        case 3:
-            play_game1();
-            break;
-        case 4:
-            play_misere_tic_tac_toe();
-            break;
+            case 1:
+                play_xo();
+                break;
+            case 2:
+                play_game2();
+                break;
+            case 3:
+                play_game1();
+                break;
+            case 4:
+                play_misere_tic_tac_toe();
+                break;
             case 5:
                 play_SUS_tic_tac_toe();
                 break;
@@ -133,4 +128,3 @@ int main() {
     }
     return 0;
 }
-// hello world
