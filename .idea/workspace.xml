@@ -12,6 +12,12 @@
   <component name="CMakePresetLoader">{
   &quot;useNewFormat&quot;: true
 }</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
   <component name="CMakeRunConfigurationManager">
     <generated>
       <config projectName="board_games" targetName="board_games" />
@@ -23,7 +29,14 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="" />
+    <list default="true" id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/infinity_XO.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/infinity_XO.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.vscode/tasks.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,65 +46,91 @@
     <option name="formatViaClangd" value="false" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "poulaemile11"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/poulaemile11/Board-Games.git",
+    "accountId": "69e4eacb-5ed1-47fe-8f59-78517028031e"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.598393235075646E-9" />
-      <entry key="MS500" value="0.020474896935286924" />
-      <entry key="S2" value="0.3782730760638875" />
-      <entry key="S5" value="0.6778321634000004" />
-      <entry key="S10" value="0.8233056318329045" />
-      <entry key="S30" value="0.9377821472992756" />
-      <entry key="S60" value="1.0594233688090557" />
-      <entry key="M2" value="2.5925546202831655" />
-      <entry key="M5" value="15.199504004988219" />
-      <entry key="M10" value="41.43450141338879" />
-      <entry key="M15" value="64.46055631597514" />
-      <entry key="M30" value="114.79775247855841" />
-      <entry key="H1" value="168.7302106417034" />
-      <entry key="H2" value="212.01725734533778" />
-      <entry key="H4" value="240.14128674120914" />
-      <entry key="D1" value="267.90280781167644" />
-      <entry key="W1" value="273.1170369116096" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000034667134463" />
+      <entry key="S2" value="1.043952522506383" />
+      <entry key="S5" value="1.3953622788343014" />
+      <entry key="S10" value="2.204261466477827" />
+      <entry key="S30" value="5.615635548282386" />
+      <entry key="S60" value="10.725064640948633" />
+      <entry key="M2" value="20.179098995482935" />
+      <entry key="M5" value="42.54933759425183" />
+      <entry key="M10" value="72.1520586106442" />
+      <entry key="M15" value="97.82140112134307" />
+      <entry key="M30" value="156.21798417503837" />
+      <entry key="H1" value="221.68570920311143" />
+      <entry key="H2" value="276.2009930661516" />
+      <entry key="H4" value="312.4840237469741" />
+      <entry key="D1" value="348.91915196707686" />
+      <entry key="W1" value="355.82806237905453" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0001124834211668" />
-      <entry key="S2" value="1.1029845627038954" />
-      <entry key="S5" value="1.402817984083841" />
-      <entry key="S10" value="1.6346794341113453" />
-      <entry key="S30" value="1.8594414517323274" />
-      <entry key="S60" value="1.9407071297293241" />
-      <entry key="M2" value="2.199190925251786" />
-      <entry key="M5" value="4.048586036369778" />
-      <entry key="M10" value="8.485216375078549" />
-      <entry key="M15" value="13.044640031556526" />
-      <entry key="M30" value="24.002341201352554" />
-      <entry key="H1" value="36.01727882564596" />
-      <entry key="H2" value="45.55941655096938" />
-      <entry key="H4" value="51.69014792400256" />
-      <entry key="D1" value="57.68918772779596" />
-      <entry key="W1" value="58.81032167213142" />
+      <entry key="MS100" value="2.423938094530128E-9" />
+      <entry key="MS500" value="0.0189192669367274" />
+      <entry key="S2" value="0.3708760573934311" />
+      <entry key="S5" value="0.6780755065135267" />
+      <entry key="S10" value="0.8952925531404359" />
+      <entry key="S30" value="1.5170128477566982" />
+      <entry key="S60" value="2.487793513616594" />
+      <entry key="M2" value="4.233521257146852" />
+      <entry key="M5" value="8.589107161494642" />
+      <entry key="M10" value="14.676629479163232" />
+      <entry key="M15" value="20.058142992573625" />
+      <entry key="M30" value="32.808707322529685" />
+      <entry key="H1" value="47.350383325527105" />
+      <entry key="H2" value="59.385989169084624" />
+      <entry key="H4" value="67.32975679390992" />
+      <entry key="D1" value="75.25071231367984" />
+      <entry key="W1" value="76.74647227748707" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.417683810992526E-7" />
-      <entry key="MS500" value="0.054858141193191746" />
-      <entry key="S2" value="0.7770090830534918" />
-      <entry key="S5" value="1.5464347017952207" />
-      <entry key="S10" value="2.0849854028290307" />
-      <entry key="S30" value="2.635395308827803" />
-      <entry key="S60" value="2.9126112650133296" />
-      <entry key="M2" value="4.739885222085316" />
-      <entry key="M5" value="19.20085367499299" />
-      <entry key="M10" value="49.863850603236585" />
-      <entry key="M15" value="77.44630814199061" />
-      <entry key="M30" value="138.7444398282554" />
-      <entry key="H1" value="204.704901424426" />
-      <entry key="H2" value="257.5493885934501" />
-      <entry key="H4" value="291.8158425282343" />
-      <entry key="D1" value="325.58907622607836" />
-      <entry key="W1" value="331.9269329404003" />
+      <entry key="MS100" value="2.447940881576975E-6" />
+      <entry key="MS500" value="0.078487045253543" />
+      <entry key="S2" value="0.7916668210884502" />
+      <entry key="S5" value="1.6956912672590034" />
+      <entry key="S10" value="2.850739712018827" />
+      <entry key="S30" value="6.962221512762374" />
+      <entry key="S60" value="13.049248614698499" />
+      <entry key="M2" value="24.26498685421946" />
+      <entry key="M5" value="51.02395516571383" />
+      <entry key="M10" value="86.73473489491553" />
+      <entry key="M15" value="117.79414506518945" />
+      <entry key="M30" value="188.9554955207567" />
+      <entry key="H1" value="268.98339979808173" />
+      <entry key="H2" value="335.55333879825014" />
+      <entry key="H4" value="379.7945098858408" />
+      <entry key="D1" value="424.1662411269626" />
+      <entry key="W1" value="432.57400590279667" />
     </decayedShown>
   </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="3NW8uNX21y5YgSXzMsYET5iGEZE" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -110,10 +149,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Users/dell/OneDrive/Desktop/Board-Games",
     "node.js.detected.package.eslint": "true",
@@ -133,9 +172,9 @@
     </key>
   </component>
   <component name="RunManager">
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
-        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
       </method>
     </configuration>
     <configuration name="board_games" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="board_games" TARGET_NAME="board_games" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="board_games" RUN_TARGET_NAME="board_games">
@@ -144,18 +183,18 @@
       </method>
     </configuration>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.board_games&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.board_games",
+        "cmake": null
       },
-      &quot;second&quot;: &quot;8dfd5a21-bd3d-465e-a60e-b93349d572ef&quot;
+      "second": "8dfd5a21-bd3d-465e-a60e-b93349d572ef"
     }
   ],
-  &quot;modificationCount&quot;: 1
-}</component>
+  "modificationCount": 5
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="" />

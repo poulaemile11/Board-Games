@@ -39,5 +39,7 @@ add_executable(board_games
 
         Four_in_a_row.h
         Four_in_a_row.cpp
+        infinity_XO.h
+        infinity_XO.cpp
 
 )
