@@ -64,5 +64,11 @@
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\board_games.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\board_games.dir\\Obstacles_Tic_Tac_Toe.cpp.obj -c \"C:\\Users\\mostafa gorafi\\Board-Games\\Obstacles_Tic_Tac_Toe.cpp\"",
   "file": "C:/Users/mostafa gorafi/Board-Games/Obstacles_Tic_Tac_Toe.cpp",
   "output": "CMakeFiles/board_games.dir/Obstacles_Tic_Tac_Toe.cpp.obj"
+},
+{
+  "directory": "C:/Users/mostafa gorafi/Board-Games/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\board_games.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\board_games.dir\\Word_Tic_Tac_Toe.cpp.obj -c \"C:\\Users\\mostafa gorafi\\Board-Games\\Word_Tic_Tac_Toe.cpp\"",
+  "file": "C:/Users/mostafa gorafi/Board-Games/Word_Tic_Tac_Toe.cpp",
+  "output": "CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj"
 }
 ]

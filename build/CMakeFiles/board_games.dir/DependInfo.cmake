@@ -16,6 +16,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/mostafa gorafi/Board-Games/Numerical_board.cpp" "CMakeFiles/board_games.dir/Numerical_board.cpp.obj" "gcc" "CMakeFiles/board_games.dir/Numerical_board.cpp.obj.d"
   "C:/Users/mostafa gorafi/Board-Games/Obstacles_Tic_Tac_Toe.cpp" "CMakeFiles/board_games.dir/Obstacles_Tic_Tac_Toe.cpp.obj" "gcc" "CMakeFiles/board_games.dir/Obstacles_Tic_Tac_Toe.cpp.obj.d"
   "C:/Users/mostafa gorafi/Board-Games/SUS.cpp" "CMakeFiles/board_games.dir/SUS.cpp.obj" "gcc" "CMakeFiles/board_games.dir/SUS.cpp.obj.d"
+  "C:/Users/mostafa gorafi/Board-Games/Word_Tic_Tac_Toe.cpp" "CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj" "gcc" "CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj.d"
   "C:/Users/mostafa gorafi/Board-Games/XO-Windows.cpp" "CMakeFiles/board_games.dir/XO-Windows.cpp.obj" "gcc" "CMakeFiles/board_games.dir/XO-Windows.cpp.obj.d"
   "C:/Users/mostafa gorafi/Board-Games/XO_Game.cpp" "CMakeFiles/board_games.dir/XO_Game.cpp.obj" "gcc" "CMakeFiles/board_games.dir/XO_Game.cpp.obj.d"
   "C:/Users/mostafa gorafi/Board-Games/main.cpp" "CMakeFiles/board_games.dir/main.cpp.obj" "gcc" "CMakeFiles/board_games.dir/main.cpp.obj.d"

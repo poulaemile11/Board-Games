@@ -15,6 +15,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/board_games.dir/Obstacles_Tic_Tac_Toe.cpp.obj.d"
   "CMakeFiles/board_games.dir/SUS.cpp.obj"
   "CMakeFiles/board_games.dir/SUS.cpp.obj.d"
+  "CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj"
+  "CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj.d"
   "CMakeFiles/board_games.dir/XO-Windows.cpp.obj"
   "CMakeFiles/board_games.dir/XO-Windows.cpp.obj.d"
   "CMakeFiles/board_games.dir/XO_Game.cpp.obj"

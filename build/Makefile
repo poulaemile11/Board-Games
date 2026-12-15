@@ -328,6 +328,30 @@ SUS.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\board_games.dir\build.make CMakeFiles/board_games.dir/SUS.cpp.s
 .PHONY : SUS.cpp.s
 
+Word_Tic_Tac_Toe.obj: Word_Tic_Tac_Toe.cpp.obj
+.PHONY : Word_Tic_Tac_Toe.obj
+
+# target to build an object file
+Word_Tic_Tac_Toe.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\board_games.dir\build.make CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.obj
+.PHONY : Word_Tic_Tac_Toe.cpp.obj
+
+Word_Tic_Tac_Toe.i: Word_Tic_Tac_Toe.cpp.i
+.PHONY : Word_Tic_Tac_Toe.i
+
+# target to preprocess a source file
+Word_Tic_Tac_Toe.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\board_games.dir\build.make CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.i
+.PHONY : Word_Tic_Tac_Toe.cpp.i
+
+Word_Tic_Tac_Toe.s: Word_Tic_Tac_Toe.cpp.s
+.PHONY : Word_Tic_Tac_Toe.s
+
+# target to generate assembly for a file
+Word_Tic_Tac_Toe.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\board_games.dir\build.make CMakeFiles/board_games.dir/Word_Tic_Tac_Toe.cpp.s
+.PHONY : Word_Tic_Tac_Toe.cpp.s
+
 XO-Windows.obj: XO-Windows.cpp.obj
 .PHONY : XO-Windows.obj
 
@@ -433,6 +457,9 @@ help:
 	@echo ... SUS.obj
 	@echo ... SUS.i
 	@echo ... SUS.s
+	@echo ... Word_Tic_Tac_Toe.obj
+	@echo ... Word_Tic_Tac_Toe.i
+	@echo ... Word_Tic_Tac_Toe.s
 	@echo ... XO-Windows.obj
 	@echo ... XO-Windows.i
 	@echo ... XO-Windows.s

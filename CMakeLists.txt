@@ -33,4 +33,6 @@ add_executable(board_games
         5x5_Tic_Tac_Toe.h
         Obstacles_Tic_Tac_Toe.cpp
         Obstacles_Tic_Tac_Toe.h
+        Word_Tic_Tac_Toe.cpp
+        Word_Tic_Tac_Toe.h
 )
