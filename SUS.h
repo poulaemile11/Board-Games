@@ -11,6 +11,7 @@
 #include <memory>
 #include <string>
 #include <optional>
+
 class Sus_board : public bgf::Board <char> {
     private:
     static constexpr char BLANK = ' ';

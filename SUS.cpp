@@ -1,7 +1,6 @@
 #include "SUS.h"
 #include <algorithm>
 #include <iostream>
-#include <unordered_set>
 #include <limits>
 #include <memory>
 #include <vector>
@@ -36,7 +35,7 @@ int Sus_board::count_new_sus(int r, int c) const {
 bool Sus_board::update_board(const bgf::Move<char> &move) {
     int c=move.get_y();
     int r=move.get_x();
-    int sym=move.get_symbol();
+    int sym= move.get_symbol();
     if (!in_bounds(r,c)||board[r][c]!=BLANK) {
         return false;
     }

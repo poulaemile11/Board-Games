@@ -5,7 +5,7 @@ ZIP_FILE:      A3_S07_Part1_Sarah_20250126_20250511_20250530_20250775.zip
 
 ID1:           20250126
 NAME1:         Poula Emile Sdik
-FILES1:        Numerical_board.h, Numerical_board.cpp
+FILES1:        Numerical_board.h , Numerical_board.cpp , SUS.h ,SUS.cpp , Four_in_a_row.h , Four_in_a_row.cpp
 
 ID2:           20250511
 NAME2:         Martin Eshaq Halim
