@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/CodeEditing/TypingAssist/VirtualSpaceOnEnter/@EntryValue" value="false" type="bool" />
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="board_games" targetName="board_games" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.598393235075646E-9" />
+      <entry key="MS500" value="0.020474896935286924" />
+      <entry key="S2" value="0.3782730760638875" />
+      <entry key="S5" value="0.6778321634000004" />
+      <entry key="S10" value="0.8233056318329045" />
+      <entry key="S30" value="0.9377821472992756" />
+      <entry key="S60" value="1.0594233688090557" />
+      <entry key="M2" value="2.5925546202831655" />
+      <entry key="M5" value="15.199504004988219" />
+      <entry key="M10" value="41.43450141338879" />
+      <entry key="M15" value="64.46055631597514" />
+      <entry key="M30" value="114.79775247855841" />
+      <entry key="H1" value="168.7302106417034" />
+      <entry key="H2" value="212.01725734533778" />
+      <entry key="H4" value="240.14128674120914" />
+      <entry key="D1" value="267.90280781167644" />
+      <entry key="W1" value="273.1170369116096" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001124834211668" />
+      <entry key="S2" value="1.1029845627038954" />
+      <entry key="S5" value="1.402817984083841" />
+      <entry key="S10" value="1.6346794341113453" />
+      <entry key="S30" value="1.8594414517323274" />
+      <entry key="S60" value="1.9407071297293241" />
+      <entry key="M2" value="2.199190925251786" />
+      <entry key="M5" value="4.048586036369778" />
+      <entry key="M10" value="8.485216375078549" />
+      <entry key="M15" value="13.044640031556526" />
+      <entry key="M30" value="24.002341201352554" />
+      <entry key="H1" value="36.01727882564596" />
+      <entry key="H2" value="45.55941655096938" />
+      <entry key="H4" value="51.69014792400256" />
+      <entry key="D1" value="57.68918772779596" />
+      <entry key="W1" value="58.81032167213142" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.417683810992526E-7" />
+      <entry key="MS500" value="0.054858141193191746" />
+      <entry key="S2" value="0.7770090830534918" />
+      <entry key="S5" value="1.5464347017952207" />
+      <entry key="S10" value="2.0849854028290307" />
+      <entry key="S30" value="2.635395308827803" />
+      <entry key="S60" value="2.9126112650133296" />
+      <entry key="M2" value="4.739885222085316" />
+      <entry key="M5" value="19.20085367499299" />
+      <entry key="M10" value="49.863850603236585" />
+      <entry key="M15" value="77.44630814199061" />
+      <entry key="M30" value="138.7444398282554" />
+      <entry key="H1" value="204.704901424426" />
+      <entry key="H2" value="257.5493885934501" />
+      <entry key="H4" value="291.8158425282343" />
+      <entry key="D1" value="325.58907622607836" />
+      <entry key="W1" value="331.9269329404003" />
+    </decayedShown>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "C/C++ File.main.cpp.executor": "Run",
+    "CMake Application.board_games.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/dell/OneDrive/Desktop/Board-Games",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.Mappings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\dell\OneDrive\Desktop\Board-Games" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="board_games" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="board_games" TARGET_NAME="board_games" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="board_games" RUN_TARGET_NAME="board_games">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.board_games&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      },
+      &quot;second&quot;: &quot;8dfd5a21-bd3d-465e-a60e-b93349d572ef&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 1
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fcbd3d93-21f3-4618-a515-9a17ccd418eb" name="Changes" comment="" />
+      <created>1796830346451</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796830346451</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>
