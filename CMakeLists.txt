@@ -34,10 +34,10 @@ add_executable(board_games
         Obstacles_Tic_Tac_Toe.cpp
         Obstacles_Tic_Tac_Toe.h
         Word_Tic_Tac_Toe.cpp
-<<<<<<< HEAD
+ 
         Word_Tic_Tac_Toe.h
-=======
+
         Four_in_a_row.h
         Four_in_a_row.cpp
->>>>>>> 7424feb3a5cf7514b46c84378f1d7cec51eb6150
+
 )

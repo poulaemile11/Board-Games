@@ -3,28 +3,58 @@
 #include <limits>
 #include <memory>
 #include <fstream>
-#include <iterator>
+#include <filesystem>
 #include <string>
 #include <cctype>
+#include <random>
+#include <unordered_set>
 #include "BoardGame_Framework.h"
+
 namespace {
-std::string loadDictionaryUpper() {
-    std::ifstream ifs("dic.txt");
+std::shared_ptr<const std::unordered_set<std::string>> loadDictionary() {
+    namespace fs = std::filesystem;
+
+    const std::vector<fs::path> candidates = {
+        fs::path("dic.txt"),
+        fs::path("..") / "dic.txt",
+        fs::path("..") / ".." / "dic.txt",
+        fs::path("..") / ".." / ".." / "dic.txt",
+        fs::path(__FILE__).parent_path() / "dic.txt"
+    };
+
+    std::ifstream ifs;
+    for (const auto& path : candidates) {
+        std::error_code ec;
+        if (fs::is_regular_file(path, ec)) {
+            ifs.open(path);
+            if (ifs.is_open()) {
+                break;
+            }
+        }
+    }
+
+    auto words = std::make_shared<std::unordered_set<std::string>>();
     if (!ifs.is_open()) {
         std::cerr << "Warning: Could not open dic.txt\n";
-        return "";
+        return words;
     }
-    std::string raw((std::istreambuf_iterator<char>(ifs)),
-                    std::istreambuf_iterator<char>());
-    for (char& c : raw) {
-        c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
-    }
-    return raw;
-}
 
-const std::string content = loadDictionaryUpper();
+    std::string token;
+    while (ifs >> token) {
+        for (char& c : token) {
+            c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+        }
+        words->insert(std::move(token));
+    }
+    return words;
 }
+} // namespace
+
 using namespace std;
+
+WordBoard::WordBoard()
+    : bgf::Board<char>(3, 3, BLANK), dictionary(loadDictionary()) {
+}
 WordConsoleUI::WordConsoleUI()
     : bgf::ConsoleUI<char>(3) {
 }
@@ -65,63 +95,28 @@ if (!in_bounds(x, y) || board[x][y] != sym) {
     return true;
 }
 bool WordBoard::is_win(const bgf::Player<char>& player) const {
-    auto isValidWord = [&](const std::string& w) -> bool {
-        if (w.size() != 3) return false;
-        for (char c : w) {
-            if (c == BLANK || c == ' ' || c == '\0') {
-                return false;
-            }
-        }
-        size_t pos = content.find(w);
-        while (pos != std::string::npos) {
-            bool leftOk = (pos == 0) || !std::isalpha(static_cast<unsigned char>(content[pos - 1]));
-            bool rightOk = (pos + w.size() >= content.size()) ||
-                           !std::isalpha(static_cast<unsigned char>(content[pos + w.size()]));
-            if (leftOk && rightOk) {
-                return true;
-            }
-            pos = content.find(w, pos + 1);
-        }
+    (void)player;
+    if (!dictionary || dictionary->empty()) {
         return false;
+    }
+
+    auto isValidWord = [&](char a, char b, char c) -> bool {
+        if (a == BLANK || b == BLANK || c == BLANK) {
+            return false;
+        }
+        std::string w{a, b, c};
+        return dictionary->find(w) != dictionary->end();
     };
 
     for (int i = 0; i < 3; ++i) {
-        std::string target;
-        target += board[i][0];
-        target += board[i][1];
-        target += board[i][2];
-        if (isValidWord(target)) {
+        if (isValidWord(board[i][0], board[i][1], board[i][2]) ||
+            isValidWord(board[0][i], board[1][i], board[2][i])) {
             return true;
         }
     }
 
-    for (int j = 0; j < 3; ++j) {
-        std::string target;
-        target += board[0][j];
-        target += board[1][j];
-        target += board[2][j];
-        if (isValidWord(target)) {
-            return true;
-        }
-    }
-
-    std::string diag1;
-    diag1 += board[0][0];
-    diag1 += board[1][1];
-    diag1 += board[2][2];
-    if (isValidWord(diag1)) {
-        return true;
-    }
-
-    std::string diag2;
-    diag2 += board[0][2];
-    diag2 += board[1][1];
-    diag2 += board[2][0];
-    if (isValidWord(diag2)) {
-        return true;
-    }
-
-    return false;
+    return isValidWord(board[0][0], board[1][1], board[2][2]) ||
+           isValidWord(board[0][2], board[1][1], board[2][0]);
 }
 
 bool WordBoard::is_draw(const bgf::Player<char>& player) const {
@@ -152,18 +147,34 @@ std::vector<bgf::Move<char>> WordBoard::get_valid_moves(char symbol) const {
 
 
 
-// martin 
+std::optional<bgf::Move<char>> WordRandomPlayer::choose_move() {
+    const bgf::Board<char>* board = this->get_board_ptr();
+    if (!board) return std::nullopt;
+
+    std::vector<bgf::Move<char>> moves = board->get_valid_moves(this->symbol);
+    if (moves.empty()) return std::nullopt;
+
+    std::uniform_int_distribution<size_t> moveDist(0, moves.size() - 1);
+    std::uniform_int_distribution<int> letterDist(0, 25);
+
+    const bgf::Move<char>& chosen = moves[moveDist(rng)];
+    char randomLetter = static_cast<char>('A' + letterDist(rng));
+
+    return bgf::Move<char>(chosen.get_x(), chosen.get_y(), randomLetter);
+}
+
+// martin
 std::array<std::shared_ptr<bgf::Player<char>>, 2> WordConsoleUI::setup_players() {
     std::array<std::shared_ptr<bgf::Player<char>>, 2> players;
     const char symbols[2] = { 'X', 'O' };
     const std::string labels[2] = { "Player 1 (X)", "Player 2 (O)" };
 
-       for (int i = 0; i < 2; ++i) {
+    for (int i = 0; i < 2; ++i) {
         std::string name = prompt_player_name(labels[i]);
         bgf::PlayerType type = prompt_player_type(labels[i]);
 
         if (type == bgf::PlayerType::RANDOM || type == bgf::PlayerType::AI) {
-            players[i] = std::make_shared<bgf::RandomPlayer<char>>(name, );
+            players[i] = std::make_shared<WordRandomPlayer>(name, symbols[i]);
         }
         else {
             players[i] = std::make_shared<bgf::Player<char>>(name, symbols[i], bgf::PlayerType::HUMAN);
@@ -171,6 +182,7 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> WordConsoleUI::setup_players()
     }
     return players;
 }
+
 std::optional<bgf::Move<char>> WordConsoleUI::get_human_move(const bgf::Player<char>& player) {
     int x = -1, y = -1;
     char sym = '\0';
@@ -179,7 +191,10 @@ std::optional<bgf::Move<char>> WordConsoleUI::get_human_move(const bgf::Player<c
     if (!(std::cin >> x >> y >> sym)) {
         std::cin.clear();
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+        return std::nullopt;
+    }
 
+    if (!std::isalpha(static_cast<unsigned char>(sym))) {
         return std::nullopt;
     }
 
