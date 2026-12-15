@@ -8,6 +8,7 @@
 #include "5x5_Tic_Tac_Toe.h"
 #include "Numerical_board.h"
 #include "NumericalConsoleUI.h"
+#include "Word_Tic_Tac_Toe.h"
 #include "SUS.h"
 #include "Diamond_Tic_Tac_Toe.h"
 
@@ -71,7 +72,14 @@ void play_5x5_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_word_tic_tac_toe() {
+    auto ui = std::make_shared<WordConsoleUI>();
+    auto board = std::make_shared<WordBoard>();
+    auto players = ui->setup_players();
 
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 
 int main() {
     while (true) {
@@ -85,6 +93,7 @@ int main() {
                 << "5. SUS_tic_tac_toe \n"
                 << "6. Diamond_tic_tac_toe \n"
                 << "7. 5x5 Tic-Tac-Toe\n"
+                << "8. Word Tic-Tac-Toe\n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -120,6 +129,9 @@ int main() {
                 break;
             case 7:
                 play_5x5_tic_tac_toe();
+                break;
+            case 8:
+                play_word_tic_tac_toe();
                 break;
             default:
                 std::cout << "Invalid choice. Try again.\n";
