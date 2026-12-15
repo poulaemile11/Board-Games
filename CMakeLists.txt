@@ -36,4 +36,8 @@ add_executable(board_games
         Word_Tic_Tac_Toe.cpp
         Four_in_a_row.h
         Four_in_a_row.cpp
+        FourByFour.cpp
+        FourByFour.h
+        PyramidTicTacToe.h
+        PyramidTicTacToe.cpp
 )
