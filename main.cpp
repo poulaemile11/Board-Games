@@ -75,7 +75,7 @@ void play_5x5_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-/*void play_word_tic_tac_toe() {
+void play_word_tic_tac_toe() {
     auto ui = std::make_shared<WordConsoleUI>();
     auto board = std::make_shared<WordBoard>();
     auto players = ui->setup_players();
@@ -83,7 +83,7 @@ void play_5x5_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-*/
+
 void play_Four_in_row() {
     auto ui = std::make_shared<FourinRow_UI>();
     auto board = std::make_shared<FourinRow_board>();
@@ -163,9 +163,9 @@ int main() {
             case 7:
                 play_5x5_tic_tac_toe();
                 break;
-            /*case 8:
+            case 8:
                 play_word_tic_tac_toe();
-                break;*/
+                break;
             case 9:
                 play_Four_in_row();
                 break;

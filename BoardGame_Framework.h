@@ -325,7 +325,7 @@ namespace bgf {
             if (!move) return false;
 
             return submit_move(*move);
-        }
+        } 
 
         // Standard blocking loop for Console games
         void run() {

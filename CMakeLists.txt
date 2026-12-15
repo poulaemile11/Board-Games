@@ -3,10 +3,6 @@ cmake_minimum_required(VERSION 3.20)
 
 project(board_games LANGUAGES CXX)
 
-
-
-
-
 set(CMAKE_CXX_STANDARD 20)
 
 include_directories(.)
@@ -34,6 +30,7 @@ add_executable(board_games
         Obstacles_Tic_Tac_Toe.cpp
         Obstacles_Tic_Tac_Toe.h
         Word_Tic_Tac_Toe.cpp
+        Word_Tic_Tac_Toe.h
         Four_in_a_row.h
         Four_in_a_row.cpp
         FourByFour.cpp
@@ -41,3 +38,4 @@ add_executable(board_games
         PyramidTicTacToe.h
         PyramidTicTacToe.cpp
 )
+
