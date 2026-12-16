@@ -14,6 +14,7 @@
 #include "Four_in_a_row.h"
 #include "FourByFour.h"
 #include "PyramidTicTacToe.h"
+#include "infinity_XO.h"
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -111,6 +112,16 @@ void play_pyramid_tictactoe() {
     game.run();
 }
 
+void play_infinity_xo() {
+    auto ui = std::make_shared<Infinity_XOConsoleUI>();
+    auto board = std::make_shared<Infinity_XOboard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -127,6 +138,7 @@ int main() {
                 << "9. Four-In-Row Tic-Tac-Toe\n"
                 << "10. 4x4 Tic-Tac-Toe\n"
                 << "11. Pyramid Tic-Tac-Toe\n"
+                << "12. Infinity XO\n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -174,6 +186,9 @@ int main() {
                 break;
             case 11:
                 play_pyramid_tictactoe();
+                break;
+            case 12:
+                play_infinity_xo();
                 break;
 
 
