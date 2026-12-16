@@ -14,6 +14,8 @@
 #include "Four_in_a_row.h"
 #include "FourByFour.h"
 #include "PyramidTicTacToe.h"
+#include "Obstacles_Tic_Tac_Toe.h"
+
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -111,6 +113,15 @@ void play_pyramid_tictactoe() {
     game.run();
 }
 
+void play_obstacles_tic_tac_toe() {
+    auto ui = std::make_shared<obstacles_tic_tac_toe_ui>();
+    auto board = std::make_shared<obstacles_tic_tac_toe_board>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -127,6 +138,7 @@ int main() {
                 << "9. Four-In-Row Tic-Tac-Toe\n"
                 << "10. 4x4 Tic-Tac-Toe\n"
                 << "11. Pyramid Tic-Tac-Toe\n"
+                << "12. Obstacles Tic-Tac-Toe\n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -176,6 +188,9 @@ int main() {
                 play_pyramid_tictactoe();
                 break;
 
+            case 12:
+                play_obstacles_tic_tac_toe();
+                break;
 
             default:
                 std::cout << "Invalid choice. Try again.\n";
