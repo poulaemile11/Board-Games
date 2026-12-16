@@ -1,3 +1,4 @@
+
 #include "BoardGame_Framework.h"
 #include "Misere_Tic_Tac_Toe.h"
 #include "XO_Game.h"
@@ -14,8 +15,8 @@
 #include "Four_in_a_row.h"
 #include "FourByFour.h"
 #include "PyramidTicTacToe.h"
+#include "infinity_XO.h"
 #include "Obstacles_Tic_Tac_Toe.h"
-
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -77,6 +78,7 @@ void play_5x5_tic_tac_toe() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
 void play_word_tic_tac_toe() {
     auto ui = std::make_shared<WordConsoleUI>();
     auto board = std::make_shared<WordBoard>();
@@ -113,6 +115,15 @@ void play_pyramid_tictactoe() {
     game.run();
 }
 
+void play_infinity_xo() {
+    auto ui = std::make_shared<Infinity_XOConsoleUI>();
+    auto board = std::make_shared<Infinity_XOboard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 void play_obstacles_tic_tac_toe() {
     auto ui = std::make_shared<obstacles_tic_tac_toe_ui>();
     auto board = std::make_shared<obstacles_tic_tac_toe_board>();
@@ -138,7 +149,8 @@ int main() {
                 << "9. Four-In-Row Tic-Tac-Toe\n"
                 << "10. 4x4 Tic-Tac-Toe\n"
                 << "11. Pyramid Tic-Tac-Toe\n"
-                << "12. Obstacles Tic-Tac-Toe\n"
+                << "12. Infinity XO\n"
+                << "13. Obstacles Tic-Tac-Toe\n"
                 << "0. Exit\n"
                 << "Choose a game: ";
 
@@ -187,11 +199,12 @@ int main() {
             case 11:
                 play_pyramid_tictactoe();
                 break;
-
             case 12:
+                play_infinity_xo();
+                break;
+            case 13:
                 play_obstacles_tic_tac_toe();
                 break;
-
             default:
                 std::cout << "Invalid choice. Try again.\n";
                 break;
