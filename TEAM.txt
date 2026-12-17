@@ -20,5 +20,5 @@ NAME4:         Youssef Elhusseni
 FILES4:        NumericalConsoleUI.cpp , NumericalConsoleUI.h
 
 GITHUB:        https://github.com/poulaemile11/Board-Games
-VIDEO_DESIGN:  https://youtube.com/...
+VIDEO_DESIGN:  https://drive.google.com/file/d/176UwzFlrWwFVj81JTzf4wb09f-IRtBsX/view?usp=sharing
 VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
